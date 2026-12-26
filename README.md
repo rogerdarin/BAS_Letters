@@ -1,4 +1,4 @@
-# Letter to the Basel Committee, August 2022
+# What became of our letter to the Basel Committee
 
 In August 2022 the Bitcoin Association Switzerland told the Basel Committee in plain words what was wrong with its proposed rules for crypto assets held by banks. We objected to three points. On two of them, the final standard of December 2022 moved our way. On the third, it moved a little.
 
